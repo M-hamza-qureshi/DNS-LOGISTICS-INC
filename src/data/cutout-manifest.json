@@ -1,0 +1,101 @@
+{
+  "fleet-hotshot": {
+    "width": 1244,
+    "height": 383,
+    "widths": [
+      640,
+      1100,
+      1244
+    ]
+  },
+  "fleet-power-only": {
+    "width": 1126,
+    "height": 729,
+    "widths": [
+      640,
+      1100,
+      1126
+    ]
+  },
+  "fleet-step-deck": {
+    "width": 1150,
+    "height": 546,
+    "widths": [
+      640,
+      1100,
+      1150
+    ]
+  },
+  "grille": {
+    "width": 1692,
+    "height": 1726,
+    "widths": [
+      640,
+      1100,
+      1600,
+      1692
+    ]
+  },
+  "hero": {
+    "width": 1446,
+    "height": 878,
+    "widths": [
+      640,
+      1100,
+      1446
+    ]
+  },
+  "hotshot": {
+    "width": 2290,
+    "height": 708,
+    "widths": [
+      640,
+      1100,
+      1600,
+      2200
+    ]
+  },
+  "on-the-road": {
+    "width": 1262,
+    "height": 838,
+    "widths": [
+      640,
+      1100,
+      1262
+    ]
+  },
+  "power-only": {
+    "width": 2149,
+    "height": 1245,
+    "widths": [
+      640,
+      1100,
+      1600,
+      2149
+    ]
+  },
+  "step-deck-53": {
+    "width": 2398,
+    "height": 647,
+    "widths": [
+      640,
+      1100,
+      1600,
+      2200
+    ]
+  },
+  "team-andrew": {
+    "width": 620,
+    "height": 682,
+    "widths": [
+      620
+    ]
+  },
+  "team-nicklas": {
+    "width": 600,
+    "height": 682,
+    "widths": [
+      600
+    ]
+  }
+}
